@@ -1,0 +1,124 @@
+
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  margin:   0;
+  background-color: #ffffff;
+  color: #1a1a1a;
+  line-height: 1.6;
+}
+
+
+header {
+  background-color: #0056b3;
+  color: white;
+  text-align: center;
+  padding: 20px 10px;
+}
+
+header img {
+  display: block;
+  margin: 0 auto 10px auto;
+}
+
+header h1 {
+  font-size: 2em;
+  margin: 0;
+}
+
+nav {
+  margin-top: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #a9d0ff;
+}
+
+/* ===== Main Content ===== */
+main {
+  padding: 30px;
+  max-width: 900px;
+  margin: auto;
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+h2, h3 {
+  color: #0056b3;
+}
+
+/* ===== Forms ===== */
+form {
+  background-color: #f2f8ff;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #cbd5e0;
+  border-radius: 5px;
+  font-size: 1em;
+}
+
+button {
+  background-color: #0056b3;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 5px;
+  font-size: 1em;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #004494;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #e6f0ff;
+  color: #333;
+  font-size: 0.9em;
+  border-top: 2px solid #0056b3;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.5em;
+  }
+
+  nav a {
+    display: block;
+    margin: 10px 0;
+  }
+
+  main {
+    padding: 20px;
+  }
+}
+img{
+    max-width: 800px;
+    height: auto;
+    border-radius: 15px;
+    margin: 0,auto;
+    display: block;
+}
